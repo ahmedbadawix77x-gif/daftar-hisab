@@ -906,7 +906,7 @@ function renderTable() {
   if (f.month !== 'all') bits.push(monthLabel(f.month));
   if (f.type !== 'all') bits.push(f.type === 'in' ? t('income') : t('expense'));
   if (f.cat !== 'all') bits.push(catName(f.cat));
-  document.getElementById('filterHint').textContent = bits.length ? ' · ' + bits.join(' · ') : '';
+  document.getElementById('filterHint').textContent = bits.length ? bits.join(' · ') : '';
   document.getElementById('demoHint').textContent = state.items.some(i => i.demo) ? t('demoTag') : '';
   document.getElementById('footRange').textContent = list.length
     ? (f.month === 'all' ? t('prAll') : monthLabel(f.month))
